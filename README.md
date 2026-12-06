@@ -21,7 +21,7 @@
 
 <h2>Nas horas vagas, curto brincar com dados e IA por pura curiosidade.</h2>
 
-<h2>Se você tem uma ideia pra tirar do papel, vamos conversar?</h2>
+<h2>Se você tem uma ideia pra tirar do papel, vamos conversar? Vamos levar a experiência do usuário mais longe, juntos!</h2>
 
 </div>
 
