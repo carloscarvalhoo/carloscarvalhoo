@@ -24,13 +24,6 @@
 <br><br>
 
 <div align="center">
-<h2> 🌐 Meu site </h2>
-<a href="https://carloscarvalho.com.br">carloscarvalho.com.br</a>
-</div>
-
-<br><br>
-
-<div align="center">
 <h1> 💜 Linguagens e ferramentas 💜 </h1>
 
 <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,tailwind,html,css,prisma,mysql,postgres,mongodb,firebase,jest,vite,git,github,figma,vscode&perline=10" />
