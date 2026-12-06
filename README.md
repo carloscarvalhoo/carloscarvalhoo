@@ -11,7 +11,7 @@
 <div>
 <h1> 👨‍💻 </h1>
 
-<h2>Sou o Carlos, Desenvolvedor Full Stack formado em Sistemas de Informação pelo Instituto Federal do Paraná - IFPR.</h2>
+<h2>Sou o Carlos, Desenvolvedor Full Stack. Formação em Sistemas de Informação pelo Instituto Federal do Paraná - IFPR.</h2>
 
 <h2>Transformo pixel em arte, criando sites e sistemas web rápidos, bonitos e fáceis de usar, em qualquer tela.</h2>
 
