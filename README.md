@@ -11,15 +11,9 @@
 <div>
 <h1> 👨‍💻 </h1>
 
-<h2>Sou o Carlos, Desenvolvedor Full Stack. Bacharel em Sistemas de Informação pelo Instituto Federal do Paraná - IFPR, onde tive a oportunidade de aprender muito além da sala de aula, trocando ideia com colegas e professores, participando de eventos e projetos, e criando uma rede de contatos que levo até hoje. Foi lá que construí uma base sólida em desenvolvimento de software, lógica, bancos de dados e arquitetura de sistemas, que uso até hoje no dia a dia.</h2>
+<h2>Sou o Carlos, desenvolvedor Full Stack com foco em Frontend. Trabalho com React, TypeScript e JavaScript no frontend e Node.js no backend, sempre pensando em quem vai usar a aplicação.</h2>
 
-<h2>Desenvolvedor Full Stack com foco em Frontend, trabalhando com React, TypeScript e JavaScript no frontend e Node.js no backend. Antes de escrever código, penso em quem vai usar a aplicação: o que essa pessoa precisa encontrar, como ela vai navegar e o que vai fazer ela voltar. A partir daí, transformo pixel em arte, criando interfaces web responsivas, rápidas e intuitivas, e soluções digitais completas, do frontend ao backend, com atenção a performance e experiência do usuário.</h2>
-
-<h2>Primeiro eu penso em quem vai visitar. Depois, no site.</h2>
-
-<h2>Como eu trabalho: observar, desenhar, construir e cuidar dos detalhes.</h2>
-
-<h2>Nas horas vagas, curto brincar com dados e IA por pura curiosidade.</h2>
+<h2>Atuo na Agência Dorac desde 2024 e sou bacharel em Sistemas de Informação pelo Instituto Federal do Paraná - IFPR. Nas horas vagas, curto brincar com dados e IA por pura curiosidade.</h2>
 
 <h2>Se você tem uma ideia pra tirar do papel, vamos conversar? Vamos levar a experiência do usuário mais longe, juntos!</h2>
 
