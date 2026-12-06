@@ -19,7 +19,7 @@
 
 <h2>Como eu trabalho: observar, desenhar, construir e cuidar dos detalhes.</h2>
 
-<h2>Nas horas vagas, curto brincar com dados e IA por pura curiosidade. Transformo pixel em arte. Vamos trabalhar juntos?</h2>
+<h2>Nas horas vagas, curto brincar com dados e IA por pura curiosidade. Estou aberto a novos desafios. Vamos trabalhar juntos?</h2>
 
 </div>
 
