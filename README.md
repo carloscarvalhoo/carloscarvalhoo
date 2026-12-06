@@ -25,8 +25,6 @@
 
 <div align="center">
 <h2> 🌐 Meu site </h2>
-<a href="https://carloscarvalho.vercel.app">carloscarvalho.vercel.app</a>
-<br>
 <a href="https://carloscarvalho.com.br">carloscarvalho.com.br</a>
 </div>
 
