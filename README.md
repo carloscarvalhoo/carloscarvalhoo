@@ -19,6 +19,8 @@
 
 <h2>Como eu trabalho: observar, desenhar, construir e cuidar dos detalhes.</h2>
 
+<h2>Nas horas vagas eu curto brincar com dados e IA, mexer com big data e machine learning só pra entender como funciona por trás. É curiosidade mesmo, e acaba me ajudando no trabalho, porque eu chego com mais ideia quando o projeto vai além da tela.</h2>
+
 </div>
 
 <br><br>
