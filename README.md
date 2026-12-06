@@ -13,7 +13,7 @@
 
 <h2>Sou o Carlos, desenvolvedor Full Stack com foco em Frontend. Trabalho com React, TypeScript e JavaScript no frontend e Node.js no backend, sempre pensando em quem vai usar a aplicação.</h2>
 
-<h2>Sou bacharel em Sistemas de Informação pelo Instituto Federal do Paraná - IFPR. Nas horas vagas, curto brincar com dados e IA.</h2>
+<h2>Sou bacharel em Sistemas de Informação pelo Instituto Federal do Paraná - IFPR. Nas horas vagas, curto brincar com dados e IA pra ver o que acontece.</h2>
 
 <h2>Se você tem uma ideia pra tirar do papel, vamos conversar? Vamos levar a experiência do usuário mais longe, juntos!</h2>
 
