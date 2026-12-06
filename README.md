@@ -11,28 +11,13 @@
 <div>
 <h1> 👨‍💻 </h1>
 
-<h2>Transformo pixel em arte: é assim que eu resumo o que faço, sem rodeio.</h2>
+<h2>Sou o Carlos, Desenvolvedor Full Stack formado em Sistemas de Informação pelo Instituto Federal do Paraná - IFPR.</h2>
 
-<h2>Sou o Carlos, Desenvolvedor Full Stack e formado em Sistemas de Informação pelo Instituto Federal do Paraná - IFPR. Crio sites e sistemas web refinados, pensados em cada detalhe para funcionar em qualquer tela.</h2>
+<h2>Transformo pixel em arte, criando sites e sistemas web rápidos, bonitos e fáceis de usar, em qualquer tela.</h2>
 
-<h2>Primeiro eu penso em quem vai visitar. Depois, no site. Cada detalhe de uma página, cada espaçamento e cada animação existe para quem está do outro lado da tela se sentir em casa.</h2>
+<h2>Primeiro eu penso em quem vai visitar. Depois, no site.</h2>
 
-<h2>Gosto de cuidar de cada detalhe para que uma página seja rápida, bonita e fácil de usar, do primeiro olhar até o último clique.</h2>
-
-</div>
-
-<br><br>
-
-<div align="center">
-<h1> ✨ Como eu trabalho ✨ </h1>
-
-<h2>Observar: quem vai usar, o que precisa resolver e onde pode se perder.</h2>
-
-<h2>Desenhar: a página, no papel e na tela, antes de escrever qualquer linha de código.</h2>
-
-<h2>Construir: com código limpo, rápido e responsivo, testando em cada tela.</h2>
-
-<h2>Cuidar: dos detalhes depois que está no ar, o que funciona fica, o que atrapalha sai.</h2>
+<h2>Como eu trabalho: observar, desenhar, construir e cuidar dos detalhes.</h2>
 
 </div>
 
